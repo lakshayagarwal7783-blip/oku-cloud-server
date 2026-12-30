@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: oku-genesis-fortress-server
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 oku_auth_server.py
+    healthCheckPath: /health
+    envVars:
+      - key: OKU_ADMIN_KEY
+        value: LAKSHAY-ADMIN-2026
+      - key: OKU_SERVER_SECRET
+        generateValue: true
