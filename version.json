@@ -1,13 +1,13 @@
 {
-  "version": "v196",
+  "version": "v197",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "MASTER FIX: Qt WebChannel Callbacks + Ctrl+K GOD-KING Spotlight + Non-Blocking AI + Universal Website Local Admin Panel",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "efe8e4a4e7bf7ccf02ea33e4c276a2d78b865ac9dfec93fbacb735e52b556b7a",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v196_AutoPatch.zip",
-  "zip_sha256": "cc4cedfea159dc911570192c4bcac3584bf9f3c2da6f2506c4ad4ce15226dd2c",
-  "sha256": "efe8e4a4e7bf7ccf02ea33e4c276a2d78b865ac9dfec93fbacb735e52b556b7a"
+  "notes": "JARVIS Always-On Wake-Up (Auto Pop-Up & Auto-Launch on Hey OKU / Hey Ko Wake Up)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "c1c046eab00fddd294553df3dd51a443af97101df2d3d8d8fca3998a9d8e7d0b",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v197_AutoPatch.zip",
+  "zip_sha256": "ba3cc843b9d737437d388a3c20cd5bb9715f37fb1d05a707a8cd0520a755f9ac",
+  "sha256": "c1c046eab00fddd294553df3dd51a443af97101df2d3d8d8fca3998a9d8e7d0b"
 }
