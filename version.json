@@ -1,13 +1,13 @@
 {
-  "version": "v197",
+  "version": "v199",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "JARVIS Always-On Wake-Up (Auto Pop-Up & Auto-Launch on Hey OKU / Hey Ko Wake Up)",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "c1c046eab00fddd294553df3dd51a443af97101df2d3d8d8fca3998a9d8e7d0b",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v197/OKU_Genesis_v197_AutoPatch.zip",
-  "zip_sha256": "ba3cc843b9d737437d388a3c20cd5bb9715f37fb1d05a707a8cd0520a755f9ac",
-  "sha256": "c1c046eab00fddd294553df3dd51a443af97101df2d3d8d8fca3998a9d8e7d0b"
+  "notes": "ALL-IN-ONE: JARVIS Wake-Up Fix + Auto-Open Holographic Reactor Boot Splash + 8K Clarity & Animations",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "dd85f4530c7c4e7c940a80b47eff5b99fc8bfe174d686d76d0e1f5b39a003e71",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v199_AutoPatch.zip",
+  "zip_sha256": "6779f87b2cddd6f58089b2f2e4a52604481bc01b152eb91f2de8aa7be2a8d683",
+  "sha256": "dd85f4530c7c4e7c940a80b47eff5b99fc8bfe174d686d76d0e1f5b39a003e71"
 }
