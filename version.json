@@ -1,13 +1,13 @@
 {
-  "version": "v206",
+  "version": "v207",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "All Features Restored + Pro 3D Clarity & Animations",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v179_Setup.exe",
+  "notes": "Phone Connect ULTRA: Same-Voice Talk + File Drop + Media/Slide Remote + Big Projects Studio",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v207/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v207/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v206_AutoPatch.zip",
-  "zip_sha256": "3ac2fc47e1899fe4d56b6b9ce33199dd6725d2fa5cb6c581eb04f533dda45069",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v207/OKU_Genesis_v207_AutoPatch.zip",
+  "zip_sha256": "57aa9d5b6b3ecab74cc6a1db6d0d1141e277ed16b3bea1bd6c3c3b7c219a6488",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
