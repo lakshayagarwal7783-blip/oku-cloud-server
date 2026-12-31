@@ -1,13 +1,13 @@
 {
-  "version": "v229",
+  "version": "v231",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Pure Black Emerald AI Agent + 1080p Cinema Sound Startup Entry + Full-App Zero-Lag Engine + Full Mobile System",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v229/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v229/OKU_Genesis_v179_Setup.exe",
+  "notes": "Fixed Voice Button Switcher (6 Clean Voices incl. Achird) + Ultra-Smooth 720p Entry + Zero Particle Lag",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v229/OKU_Genesis_v229_AutoPatch.zip",
-  "zip_sha256": "3cc320a6196f7104078a44c222fad70f7a16896a5990b04e327164370f9acfe1",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v231_AutoPatch.zip",
+  "zip_sha256": "0c4448a89ac3222aebdb3bc9f78ce707d8b61dfee2cc3012f36fdc09d5e77571",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
