@@ -1,13 +1,13 @@
 {
-  "version": "v195",
+  "version": "v196",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "MEGA E-Commerce 3D Store Factory (6-Page Store + Admin Panel + WhatsApp Checkout + Deploy ZIP)",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "0baa6476c32b605778faba9cbf4dbfd6cbec1ae846278c7f249813350b49d472",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v195_AutoPatch.zip",
-  "zip_sha256": "3e61b2e812b7da9cc8130a3596d5e70fdd97b68cbe8b016ba01ff923077e3e9c",
-  "sha256": "0baa6476c32b605778faba9cbf4dbfd6cbec1ae846278c7f249813350b49d472"
+  "notes": "MASTER FIX: Qt WebChannel Callbacks + Ctrl+K GOD-KING Spotlight + Non-Blocking AI + Universal Website Local Admin Panel",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "efe8e4a4e7bf7ccf02ea33e4c276a2d78b865ac9dfec93fbacb735e52b556b7a",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v196/OKU_Genesis_v196_AutoPatch.zip",
+  "zip_sha256": "cc4cedfea159dc911570192c4bcac3584bf9f3c2da6f2506c4ad4ce15226dd2c",
+  "sha256": "efe8e4a4e7bf7ccf02ea33e4c276a2d78b865ac9dfec93fbacb735e52b556b7a"
 }
