@@ -1,13 +1,13 @@
 {
-  "version": "v200",
+  "version": "v201",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "E-Commerce Photos + 1-Click Live Hosting + Pro Tools + Ultra-Sensitive Wake Fix",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "9cb0d57ea2d17bbb59e7b7e9f882705c15e34294230b725c2f3eebf552e24cbd",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v200_AutoPatch.zip",
-  "zip_sha256": "146745953e09021b040b70611c73301138ba87ec378c25f9ae35b1a66c12444f",
-  "sha256": "9cb0d57ea2d17bbb59e7b7e9f882705c15e34294230b725c2f3eebf552e24cbd"
+  "notes": "True 3D Holographic Gyroscope & Warp-Tunnel Entry Animation",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v201/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v201/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "02065282eb7a7fbae77f7d77a7e121a8c2a08b1d80f7c3c2f72367e67320d962",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v201/OKU_Genesis_v201_AutoPatch.zip",
+  "zip_sha256": "a5d205eb4f47172be81ba01b46e54fd496fb57840ca90b015794ee074331984a",
+  "sha256": "02065282eb7a7fbae77f7d77a7e121a8c2a08b1d80f7c3c2f72367e67320d962"
 }
