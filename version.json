@@ -1,13 +1,13 @@
 {
-  "version": "v216",
+  "version": "v215",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "QtWebEngine Native WebM Entry Video Fix",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v216/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v216/OKU_Genesis_v179_Setup.exe",
+  "notes": "Second Theme: OKU Command Center HUD (Satellite Map + Circuit Core + Agent Town)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v216/OKU_Genesis_v216_AutoPatch.zip",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v215_AutoPatch.zip",
   "zip_sha256": "3000ac7348c65b7f59458835d34f2d81315d69d777a166f176430f1d40d5feed",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
