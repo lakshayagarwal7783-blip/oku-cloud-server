@@ -1,13 +1,13 @@
 {
-  "version": "v190",
+  "version": "v191",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "8K Clarity + Real Animations + Main Router Counter + HD Golden Network Switch",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v190/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v190/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "8da570e8638c6c77b1b35db0aab251977b858e883f1e3436ca3d6606269163ff",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v190/OKU_Genesis_v190_AutoPatch.zip",
-  "zip_sha256": "0de3403e1d0a6f81f4c656a30f5e8004fa4ee3d617e9daeab48eda1cc186f0d9",
-  "sha256": "8da570e8638c6c77b1b35db0aab251977b858e883f1e3436ca3d6606269163ff"
+  "notes": "Autonomous Desktop Agent + YouTube Studio + Proper WhatsApp + Removed Neural/Galaxy 3D",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "856cc0f394609858e84f2c08cbf5bdc868f8932d3e6cccc0e2b43e9afc229198",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v191_AutoPatch.zip",
+  "zip_sha256": "0443029f67a510fd0161f3f56f359566a8a74b0ea7c1cc03fd50da9ec3712af0",
+  "sha256": "856cc0f394609858e84f2c08cbf5bdc868f8932d3e6cccc0e2b43e9afc229198"
 }
