@@ -1,13 +1,13 @@
 {
-  "version": "v183",
+  "version": "v184",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "1.0x Normal Speaking & Listening Speed + Zero-Echo",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "aa8e45c6cea8e30f900cbfd432ed62cc26c96d6ab63b0919fbdd8f5f9b5e6ee9",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v183_AutoPatch.zip",
-  "zip_sha256": "7358a988bb15a4494f2b7cb99e3f1debbbf380949616ddfc696077741141a53f",
-  "sha256": "aa8e45c6cea8e30f900cbfd432ed62cc26c96d6ab63b0919fbdd8f5f9b5e6ee9"
+  "notes": "Hey Okyu Wake + 1-Click Open + PC Auto-Start + Sharp 3D Intro",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "300a0f3ce90991acddff7725b36bff23535e6d0e1fa2392f90882b2c670b8939",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v184_AutoPatch.zip",
+  "zip_sha256": "9c66d0b156ae81ed6f83bef52a94f6ae497c9db8488e703955af929cdbd44b07",
+  "sha256": "300a0f3ce90991acddff7725b36bff23535e6d0e1fa2392f90882b2c670b8939"
 }
