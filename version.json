@@ -1,13 +1,13 @@
 {
-  "version": "v193",
+  "version": "v195",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU GOD-MODE Enterprise Suite: 5-Agent AI War Room + Deep Research + Full-Stack App Builder + Live Lecture AI + 8K Screen Solver + Ctrl+K Spotlight",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "02f42505e0ce3a54991093d7b07d3abb651bab047140f0a855f62badc975ebd8",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v193_AutoPatch.zip",
-  "zip_sha256": "338e028853c65335a9a2a4abe3aca9db141df799e91b15ea29ab0c272b5e53b4",
-  "sha256": "02f42505e0ce3a54991093d7b07d3abb651bab047140f0a855f62badc975ebd8"
+  "notes": "MEGA E-Commerce 3D Store Factory (6-Page Store + Admin Panel + WhatsApp Checkout + Deploy ZIP)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "0baa6476c32b605778faba9cbf4dbfd6cbec1ae846278c7f249813350b49d472",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v195/OKU_Genesis_v195_AutoPatch.zip",
+  "zip_sha256": "3e61b2e812b7da9cc8130a3596d5e70fdd97b68cbe8b016ba01ff923077e3e9c",
+  "sha256": "0baa6476c32b605778faba9cbf4dbfd6cbec1ae846278c7f249813350b49d472"
 }
