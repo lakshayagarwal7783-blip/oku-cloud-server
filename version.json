@@ -1,13 +1,13 @@
 {
-  "version": "v214",
+  "version": "v215",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Soft Mysterious Storyteller Girl Voice + 60fps App Animations",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v179_Setup.exe",
+  "notes": "Second Theme: OKU Command Center HUD (Satellite Map + Circuit Core + Agent Town)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v214_AutoPatch.zip",
-  "zip_sha256": "52b21b2684c7139d326420d701344c18092b09436153439c447de09f1abc6e51",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v215_AutoPatch.zip",
+  "zip_sha256": "49f1223c4238353150ede56a68f1fd4410a9874cdc26d60f6876dadf9aa58790",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
