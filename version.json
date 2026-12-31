@@ -1,0 +1,13 @@
+{
+  "version": "v180",
+  "founder": "LAKSHAY AGARWAL",
+  "auto_update": true,
+  "mandatory": false,
+  "notes": "Zero-Echo Self-Hearing Fix",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v180/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v180/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "9d58e34e16df18ef411649480318af217bb4ef6b0300ade49949a905844536d2",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v180/OKU_Genesis_v180_AutoPatch.zip",
+  "zip_sha256": "03de8153dd5f12fc5f420fd5ee0395c39a39816cb7a96cb404afaea42c66fade",
+  "sha256": "9d58e34e16df18ef411649480318af217bb4ef6b0300ade49949a905844536d2"
+}
