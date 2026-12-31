@@ -1,13 +1,13 @@
 {
-  "version": "v184",
+  "version": "v187",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Hey Okyu Wake + 1-Click Open + PC Auto-Start + Sharp 3D Intro",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "bbd8bba4ef6f679328a8fae9c1848f234095d1cef311e9d4ef0e85998135665c",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v184/OKU_Genesis_v184_AutoPatch.zip",
-  "zip_sha256": "6183e42e894fdef846fcf9fa5f4744dcc7ba94c66e7f9fba7990040f85b3997f",
-  "sha256": "bbd8bba4ef6f679328a8fae9c1848f234095d1cef311e9d4ef0e85998135665c"
+  "notes": "Real 3D + Network Radar + Long-Term Memory",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v187/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v187/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "cbb418b07a2743659977243ecfa022104ccd980828840e777fc745c5bb90802a",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v187/OKU_Genesis_v187_AutoPatch.zip",
+  "zip_sha256": "7d20bd2cfcf307293fb95fb2ea1580eedcd9c3670393eaaa5508ce5c444f3821",
+  "sha256": "cbb418b07a2743659977243ecfa022104ccd980828840e777fc745c5bb90802a"
 }
