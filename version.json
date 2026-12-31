@@ -1,13 +1,13 @@
 {
-  "version": "v212",
+  "version": "v214",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Phone FULL ACCESS Hub: OTP + Notifications + Camera Studio + All Apps + Hardware",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v212/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v212/OKU_Genesis_v179_Setup.exe",
+  "notes": "Soft Mysterious Storyteller Girl Voice + 60fps App Animations",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v212/OKU_Genesis_v212_AutoPatch.zip",
-  "zip_sha256": "d5616c3c9bca51749533e21c834355935b4816ecbac36129903ee2773d448cd6",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v214/OKU_Genesis_v214_AutoPatch.zip",
+  "zip_sha256": "52b21b2684c7139d326420d701344c18092b09436153439c447de09f1abc6e51",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
