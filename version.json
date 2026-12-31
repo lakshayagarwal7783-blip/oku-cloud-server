@@ -1,13 +1,13 @@
 {
-  "version": "v217",
+  "version": "v218",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Master All-In-One: Unmuted Entry Video + Starting Sound + Storyteller Voice + Command HUD Theme + 60fps FX",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v179_Setup.exe",
+  "notes": "Clean Enhanced Single Entry Video + Removed Starting Girl Intro & 2nd Theme",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v217_AutoPatch.zip",
-  "zip_sha256": "3fc79d8bb6b7e1b035a4af2cae0470bf0f938cec8b9831d1f1621985139cfb5f",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v218_AutoPatch.zip",
+  "zip_sha256": "e7f5f986917f57274b16210295bfe60f16218fc33604b82b9997534ac680f434",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
