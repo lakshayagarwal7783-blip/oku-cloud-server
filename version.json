@@ -1,13 +1,13 @@
 {
-  "version": "v209",
+  "version": "v210",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Zero-Lag Mobile UI + Fast Live Cast + Same Wi-Fi Firewall 8790 Fix",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v209/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v209/OKU_Genesis_v179_Setup.exe",
+  "notes": "Complete Phone Link Zero-Lag + Fast Binary Live Cast + Same Wi-Fi Fix",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v210/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v210/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v209/OKU_Genesis_v209_AutoPatch.zip",
-  "zip_sha256": "bd93ad296a20028d850ba47aeb40a0cf1fbf238a0fe13987a727cdfc97931698",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v210/OKU_Genesis_v210_AutoPatch.zip",
+  "zip_sha256": "d805270104ed342e9896c39eba8317574453da3b8e6bf021175db7bd08511200",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
