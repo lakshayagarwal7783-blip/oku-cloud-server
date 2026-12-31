@@ -1,13 +1,13 @@
 {
-  "version": "v218",
+  "version": "v220",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Clean Enhanced Single Entry Video + Removed Starting Girl Intro & 2nd Theme",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v179_Setup.exe",
+  "notes": "Complete Clean Restore: Native 3D Intro + Sound FX + Storyteller Voice + 60fps FX",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v220/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v220/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v218/OKU_Genesis_v218_AutoPatch.zip",
-  "zip_sha256": "e7f5f986917f57274b16210295bfe60f16218fc33604b82b9997534ac680f434",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v220/OKU_Genesis_v220_AutoPatch.zip",
+  "zip_sha256": "ae804dc07fae581a416d97d0da4832a47ce4f89189d473f9a6be99467d76ac86",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
