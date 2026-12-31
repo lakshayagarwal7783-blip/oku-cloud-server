@@ -1,13 +1,13 @@
 {
-  "version": "v215",
+  "version": "v217",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Second Theme: OKU Command Center HUD (Satellite Map + Circuit Core + Agent Town)",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v179_Setup.exe",
+  "notes": "Master All-In-One: Unmuted Entry Video + Starting Sound + Storyteller Voice + Command HUD Theme + 60fps FX",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v215/OKU_Genesis_v215_AutoPatch.zip",
-  "zip_sha256": "3000ac7348c65b7f59458835d34f2d81315d69d777a166f176430f1d40d5feed",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v217/OKU_Genesis_v217_AutoPatch.zip",
+  "zip_sha256": "3fc79d8bb6b7e1b035a4af2cae0470bf0f938cec8b9831d1f1621985139cfb5f",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
