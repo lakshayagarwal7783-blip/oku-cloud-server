@@ -1,13 +1,13 @@
 {
-  "version": "v191",
+  "version": "v192",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Autonomous Desktop Agent + YouTube Studio + Proper WhatsApp + Removed Neural/Galaxy 3D",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "856cc0f394609858e84f2c08cbf5bdc868f8932d3e6cccc0e2b43e9afc229198",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v191/OKU_Genesis_v191_AutoPatch.zip",
-  "zip_sha256": "0443029f67a510fd0161f3f56f359566a8a74b0ea7c1cc03fd50da9ec3712af0",
-  "sha256": "856cc0f394609858e84f2c08cbf5bdc868f8932d3e6cccc0e2b43e9afc229198"
+  "notes": "OKU TITAN OS: 1-Hour Autopilot + Live Telemetry + Study/Website Factories + 8K Click Physics",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "8dcdcc13be6bff756f1d516c560403f9c5bdf887830139042ed0f2d0641473e9",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v192_AutoPatch.zip",
+  "zip_sha256": "f22823ed27d9a1e60bfd6def85401601222a4361e8adc6e1b56cc648a5b531a2",
+  "sha256": "8dcdcc13be6bff756f1d516c560403f9c5bdf887830139042ed0f2d0641473e9"
 }
