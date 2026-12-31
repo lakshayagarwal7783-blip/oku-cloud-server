@@ -1,13 +1,13 @@
 {
-  "version": "v204",
+  "version": "v206",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Clean Pro Workspace + Ultra-Crisp Clarity + 60fps 3D Animations",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v204/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v204/OKU_Genesis_v179_Setup.exe",
+  "notes": "All Features Restored + Pro 3D Clarity & Animations",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v204/OKU_Genesis_v204_AutoPatch.zip",
-  "zip_sha256": "fd7ba36148d6969de86caf3ab2fd903f76901f7f3b7644b16c8cad2053b91737",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v206/OKU_Genesis_v206_AutoPatch.zip",
+  "zip_sha256": "3ac2fc47e1899fe4d56b6b9ce33199dd6725d2fa5cb6c581eb04f533dda45069",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
