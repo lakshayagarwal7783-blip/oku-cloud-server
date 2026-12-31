@@ -1,13 +1,13 @@
 {
-  "version": "v231",
+  "version": "v232",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Fixed Voice Button Switcher (6 Clean Voices incl. Achird) + Ultra-Smooth 720p Entry + Zero Particle Lag",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v179_Setup.exe",
+  "notes": "Auto-Paired Phone FULL ACCESS Hub + 6 Clean Voices (Despina, Aoede, Leda, Achird, Charon, Alnilam; Russian Removed) + Pure Black Emerald Agent + Ultra-Smooth Zero-Lag Engine",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v232/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v232/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v231/OKU_Genesis_v231_AutoPatch.zip",
-  "zip_sha256": "0c4448a89ac3222aebdb3bc9f78ce707d8b61dfee2cc3012f36fdc09d5e77571",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v232/OKU_Genesis_v232_AutoPatch.zip",
+  "zip_sha256": "c785fa3f212f235c952f1ef7b9668aed17e6cf5880a482c76afdce34e301e8db",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
