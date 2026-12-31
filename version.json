@@ -1,13 +1,13 @@
 {
-  "version": "v199",
+  "version": "v200",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "ALL-IN-ONE: JARVIS Wake-Up Fix + Auto-Open Holographic Reactor Boot Splash + 8K Clarity & Animations",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "25517dd79469cc33b057779f6c79fa9a0fb28ba8000ea9866c36b6334ad3a89c",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v199/OKU_Genesis_v199_AutoPatch.zip",
+  "notes": "E-Commerce Photos + 1-Click Live Hosting + Pro Tools + Ultra-Sensitive Wake Fix",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "9cb0d57ea2d17bbb59e7b7e9f882705c15e34294230b725c2f3eebf552e24cbd",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v200/OKU_Genesis_v200_AutoPatch.zip",
   "zip_sha256": "146745953e09021b040b70611c73301138ba87ec378c25f9ae35b1a66c12444f",
-  "sha256": "25517dd79469cc33b057779f6c79fa9a0fb28ba8000ea9866c36b6334ad3a89c"
+  "sha256": "9cb0d57ea2d17bbb59e7b7e9f882705c15e34294230b725c2f3eebf552e24cbd"
 }
