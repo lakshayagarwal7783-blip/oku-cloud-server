@@ -1,13 +1,13 @@
 {
-  "version": "v181",
+  "version": "v183",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "Instant Hearing + Zero-Echo Fix",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v181/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v181/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "0f0b05f24aafadc6d6bd809f493bb4448ecb02e014c45ac72be8298ff3594368",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v181/OKU_Genesis_v181_AutoPatch.zip",
-  "zip_sha256": "078171fa0ff5b0b3b1b264513152d1b09596747cc735929f49c5865914a2a5ff",
-  "sha256": "0f0b05f24aafadc6d6bd809f493bb4448ecb02e014c45ac72be8298ff3594368"
+  "notes": "1.0x Normal Speaking & Listening Speed + Zero-Echo",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "aa8e45c6cea8e30f900cbfd432ed62cc26c96d6ab63b0919fbdd8f5f9b5e6ee9",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v183/OKU_Genesis_v183_AutoPatch.zip",
+  "zip_sha256": "7358a988bb15a4494f2b7cb99e3f1debbbf380949616ddfc696077741141a53f",
+  "sha256": "aa8e45c6cea8e30f900cbfd432ed62cc26c96d6ab63b0919fbdd8f5f9b5e6ee9"
 }
