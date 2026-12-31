@@ -1,13 +1,13 @@
 {
-  "version": "v192",
+  "version": "v193",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU TITAN OS: 1-Hour Autopilot + Live Telemetry + Study/Website Factories + 8K Click Physics",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "8dcdcc13be6bff756f1d516c560403f9c5bdf887830139042ed0f2d0641473e9",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v192/OKU_Genesis_v192_AutoPatch.zip",
-  "zip_sha256": "f22823ed27d9a1e60bfd6def85401601222a4361e8adc6e1b56cc648a5b531a2",
-  "sha256": "8dcdcc13be6bff756f1d516c560403f9c5bdf887830139042ed0f2d0641473e9"
+  "notes": "OKU GOD-MODE Enterprise Suite: 5-Agent AI War Room + Deep Research + Full-Stack App Builder + Live Lecture AI + 8K Screen Solver + Ctrl+K Spotlight",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "02f42505e0ce3a54991093d7b07d3abb651bab047140f0a855f62badc975ebd8",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v193/OKU_Genesis_v193_AutoPatch.zip",
+  "zip_sha256": "338e028853c65335a9a2a4abe3aca9db141df799e91b15ea29ab0c272b5e53b4",
+  "sha256": "02f42505e0ce3a54991093d7b07d3abb651bab047140f0a855f62badc975ebd8"
 }
