@@ -1,13 +1,13 @@
 {
-  "version": "v250",
+  "version": "v249",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU v250: Desktop Auto-Update Fixed (Fresh AutoPatch + Port 8792 + _internal UI Sync)",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
-  "exe_sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
-  "zip_sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7",
-  "sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7"
+  "notes": "OKU v249: Orb Fix + TTS Silent Fix + Strict Hey OKU + Splash Logo + Phone Fix",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v249/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v249/OKU_Genesis_v179_Setup.exe",
+  "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v249/OKU_Genesis_v249_AutoPatch.zip",
+  "zip_sha256": "68b6afbbca1d08629515a077876cda244e5381dfc7926abbccb82de9de0451a6",
+  "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
