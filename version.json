@@ -1,13 +1,13 @@
 {
-  "version": "v252",
+  "version": "v253",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU v252: Full Codebase Audit Clean (OTA Port 8792 + Read-Only Safe Extract + Zero Pollinations + CPU Saver)",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v252/OKU_Genesis_v252_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v252/OKU_Genesis_v252_AutoPatch.zip",
-  "exe_sha256": "02c2e5b37c34b346141a72a9b895dac46958cf88fd25a1d15fbf0ea9a845e0d7",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v252/OKU_Genesis_v252_AutoPatch.zip",
-  "zip_sha256": "02c2e5b37c34b346141a72a9b895dac46958cf88fd25a1d15fbf0ea9a845e0d7",
-  "sha256": "02c2e5b37c34b346141a72a9b895dac46958cf88fd25a1d15fbf0ea9a845e0d7"
+  "notes": "OKU Genesis v253: 16/16 Verified Clean Build (Orb + TTS + Hey OKU + Edit-Protection + Mouse Resize + Auto-Update Fix)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v253/OKU_Genesis_v253_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v253/OKU_Genesis_v253_AutoPatch.zip",
+  "exe_sha256": "319f2c02b4f2229b601767b959124b6c81ac4f75afb50add4a25488980c892db",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v253/OKU_Genesis_v253_AutoPatch.zip",
+  "zip_sha256": "319f2c02b4f2229b601767b959124b6c81ac4f75afb50add4a25488980c892db",
+  "sha256": "319f2c02b4f2229b601767b959124b6c81ac4f75afb50add4a25488980c892db"
 }
