@@ -1,13 +1,13 @@
 {
-  "version": "v236",
+  "version": "v239",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU v236: Phone Back Camera + Live Back Cam Preview + Back Photo to PC",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v236/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v236/OKU_Genesis_v179_Setup.exe",
+  "notes": "OKU v239: Phone Back Cam + Icon Lock + E-Commerce HD Photos + Zero-Lag + Bright Girl",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v236/OKU_Genesis_v236_AutoPatch.zip",
-  "zip_sha256": "5226968d29ae2126eba07fa9c1d8cdd681b56d07d5e619799ba3e0c866288996",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v239_AutoPatch.zip",
+  "zip_sha256": "b80df336c0419ebec750e346c47a2db78f7459be92f32c410ffa8aef3ff1a754",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
