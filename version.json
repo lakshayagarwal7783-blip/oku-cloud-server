@@ -1,13 +1,13 @@
 {
-  "version": "v239",
+  "version": "v242",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU v239: Phone Back Cam + Icon Lock + E-Commerce HD Photos + Zero-Lag + Bright Girl",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v179_Setup.exe",
+  "notes": "OKU v242: New Flagship OKU Logo + E-Commerce 100% HD Photos + Phone Back Camera",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v242/OKU_Genesis_v179_Setup.exe",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v242/OKU_Genesis_v179_Setup.exe",
   "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v239/OKU_Genesis_v239_AutoPatch.zip",
-  "zip_sha256": "b80df336c0419ebec750e346c47a2db78f7459be92f32c410ffa8aef3ff1a754",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v242/OKU_Genesis_v242_AutoPatch.zip",
+  "zip_sha256": "e1699cc1ec864d15f47ea78d5a118daf9be6513c14a7888367415656e61d90c5",
   "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
 }
