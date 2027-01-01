@@ -1,13 +1,13 @@
 {
-  "version": "v254",
+  "version": "v255",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU Genesis v254: Dual-Path Auto-Update (_internal/ui + ui) for All PCs",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v254/OKU_Genesis_v254_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v254/OKU_Genesis_v254_AutoPatch.zip",
-  "exe_sha256": "60a0f8a650be030cc21c2d2c1e54149dbaed921220cb160acd463b87ef27ff82",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v254/OKU_Genesis_v254_AutoPatch.zip",
-  "zip_sha256": "60a0f8a650be030cc21c2d2c1e54149dbaed921220cb160acd463b87ef27ff82",
-  "sha256": "60a0f8a650be030cc21c2d2c1e54149dbaed921220cb160acd463b87ef27ff82"
+  "notes": "OKU Genesis v255: Background Hang 100% Fixed (Removed RAF Override + Clean Video Pause)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v255/OKU_Genesis_v255_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v255/OKU_Genesis_v255_AutoPatch.zip",
+  "exe_sha256": "58c793cdf00a936702154222f4b54a641f4bcb6e445e3d94dab0bb595087b77b",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v255/OKU_Genesis_v255_AutoPatch.zip",
+  "zip_sha256": "58c793cdf00a936702154222f4b54a641f4bcb6e445e3d94dab0bb595087b77b",
+  "sha256": "58c793cdf00a936702154222f4b54a641f4bcb6e445e3d94dab0bb595087b77b"
 }
