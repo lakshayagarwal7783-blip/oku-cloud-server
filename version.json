@@ -1,13 +1,13 @@
 {
-  "version": "v248",
+  "version": "v250",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU v248: Voice Lock + Glitch Fix + HD Video Studio + Live & Past News + Flagship Logo",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v248/OKU_Genesis_v179_Setup.exe",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v248/OKU_Genesis_v179_Setup.exe",
-  "exe_sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v248/OKU_Genesis_v248_AutoPatch.zip",
-  "zip_sha256": "5ba48decbe9e0c459c558f1bfd546e4b90824a6e8b31660efc8246d82464572e",
-  "sha256": "2e3fb6b7a61b7e066b347947bbba6fd51410f28ac400e13360a168c270a39c52"
+  "notes": "OKU v250: Desktop Auto-Update Fixed (Fresh AutoPatch + Port 8792 + _internal UI Sync)",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
+  "exe_sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v250/OKU_Genesis_v250_AutoPatch.zip",
+  "zip_sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7",
+  "sha256": "b8ccb0ba08e2804b5dda37122f27eb3dd227977d63476692aaa8f1b1680d04e7"
 }
