@@ -1,13 +1,13 @@
 {
-  "version": "v257",
+  "version": "v258",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU Genesis v257: All 4 Optional API Keys Fix + Fixed 100% Zoom Lock + 3D Persona Side Bar & Hide/Show Toggle",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
-  "exe_sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
-  "zip_sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b",
-  "sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b"
+  "notes": "OKU Genesis v258: Live Today News + Gold/Silver/USD Rates + Live Web Search",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
+  "exe_sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
+  "zip_sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7",
+  "sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7"
 }
