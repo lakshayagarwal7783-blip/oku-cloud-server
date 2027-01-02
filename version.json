@@ -1,13 +1,13 @@
 {
-  "version": "v256",
+  "version": "v257",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU Genesis v256: OTA Permission-Denied Permanent Fix + Dual-Path Auto-Update + Background Hang Fix",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v256/OKU_Genesis_v256_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v256/OKU_Genesis_v256_AutoPatch.zip",
-  "exe_sha256": "e4533bc308b85a6f4a8f2404bdadc937d526e5ee768e383903b786a3cfb92537",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v256/OKU_Genesis_v256_AutoPatch.zip",
-  "zip_sha256": "e4533bc308b85a6f4a8f2404bdadc937d526e5ee768e383903b786a3cfb92537",
-  "sha256": "e4533bc308b85a6f4a8f2404bdadc937d526e5ee768e383903b786a3cfb92537"
+  "notes": "OKU Genesis v257: All 4 Optional API Keys Fix + Fixed 100% Zoom Lock + 3D Persona Side Bar & Hide/Show Toggle",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
+  "exe_sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v257/OKU_Genesis_v257_AutoPatch.zip",
+  "zip_sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b",
+  "sha256": "0c1b6bf349b3abbe31913e74390f6ced806c4ad108348091d5bb51c80a9de91b"
 }
