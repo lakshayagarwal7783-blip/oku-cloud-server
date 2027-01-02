@@ -1,13 +1,13 @@
 {
-  "version": "v258",
+  "version": "v259",
   "founder": "LAKSHAY AGARWAL",
   "auto_update": true,
   "mandatory": false,
-  "notes": "OKU Genesis v258: Live Today News + Gold/Silver/USD Rates + Live Web Search",
-  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
-  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
-  "exe_sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7",
-  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v258/OKU_Genesis_v258_AutoPatch.zip",
-  "zip_sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7",
-  "sha256": "f5b60aa4e918d3428c89a61534235a717c8383ec6ef6ae58d364674d7db904c7"
+  "notes": "OKU Genesis v259: 100/100 Clean PC Verified + Auto-Update 8792 LIVE + News/Gold/Web + Zoom Lock + 3D Persona Clean UI",
+  "download_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v259/OKU_Genesis_v259_AutoPatch.zip",
+  "exe_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v259/OKU_Genesis_v259_AutoPatch.zip",
+  "exe_sha256": "22a1f5fe8aa543a829ab61300db980636113a52228e129e2d4cfcbe4407d54fe",
+  "zip_url": "https://github.com/lakshayagarwal7783-blip/oku-cloud-server/releases/download/v259/OKU_Genesis_v259_AutoPatch.zip",
+  "zip_sha256": "22a1f5fe8aa543a829ab61300db980636113a52228e129e2d4cfcbe4407d54fe",
+  "sha256": "22a1f5fe8aa543a829ab61300db980636113a52228e129e2d4cfcbe4407d54fe"
 }
